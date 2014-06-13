@@ -17,7 +17,7 @@ R1 = load $input_bam using BamLoader('yes');
 ```
 ```
 ## QualityFilter
-R2 = FILTER **R1** BY mapqual > $min_quality;
+R2 = FILTER R1 BY mapqual > $min_quality;
 ```
 
 ```
