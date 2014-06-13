@@ -1,8 +1,3 @@
-```
-## LoadBAM
-R1 = load 'input.bam' using BamLoader('yes'); 
-
-```
 #### Inputs
 
 - BAMFile (hdfs-files)
@@ -15,6 +10,11 @@ R1 = load 'input.bam' using BamLoader('yes');
 
 #### Steps
 
+```
+## LoadBAM
+R1 = load 'input.bam' using BamLoader('yes'); 
+
+```
 ```
 ## QualityFilter
 R2 = A = FILTER A BY mapqual > $min_quality;
