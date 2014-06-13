@@ -1,23 +1,23 @@
 #### Inputs
 
-- BAMFile (hdfs-files)
-- Min Quality (integer, default: 30)
+- BAMFile (hdfs-files) [$input_bam]
+- Min Quality (integer, default: 30) [$min_quality]
 
 #### Outputs
 
-- Read Mapping Quality (hdfs file)
-- Coverage (hdfs file)
+- Read Mapping Quality (hdfs file) [$output_mapqual_dist]
+- Coverage (hdfs file) [$output_coverage]
 
 #### Steps
 
 ```
 ## LoadBAM
-R1 = load 'input.bam' using BamLoader('yes'); 
+R1 = load $input_bam using BamLoader('yes'); 
 
 ```
 ```
 ## QualityFilter
-R2 = A = FILTER A BY mapqual > $min_quality;
+R2 = FILTER **R1** BY mapqual > $min_quality;
 ```
 
 ```
