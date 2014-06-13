@@ -41,7 +41,7 @@ R5 = ORDER R5_3 BY group;
 STORE R5 into $output_mapqual_dist;
 ```
 
-#### Dipendencies
+#### Dependencies
 
 ```
 LoadBAM -> QualityFilter
