@@ -44,8 +44,10 @@ STORE R5 into $output_mapqual_dist;
 #### Dependencies
 
 ```
-LoadBAM -> QualityFilter
-QualityFilter -> UnmappedFilter
-UnmappedFilter --> Coverage
-UnmappedFilter --> ReadMappingQuality
+                                               ReadMappingQuality
+                                             /
+LoadBAM --> QualityFilter --> UnmappedFilter 
+                                             \
+                                               Coverage 
+
 ```
