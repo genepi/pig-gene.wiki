@@ -1,0 +1,5 @@
+- AutoSave
+- input, input2, options, options2 --> wie intuitiver machen?? zwischen lösung: wiki page
+- Probleme bei Leerzeichen in Workflow-Name
+- Delete: nachfragen!
+- Open: Mit einem Klick öffnen
